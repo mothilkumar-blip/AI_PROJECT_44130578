@@ -1,0 +1,24 @@
+Task: write {n_ideas} NEW social media post ideas for this page.
+
+Computed facts (calculated with pandas, do not recalculate):
+- Best posting slot: {best_time}
+- Caption patterns of the top posts compared with all posts:
+{patterns_json}
+
+Top posts (platform, post_type, caption, engagement score):
+{top_posts_json}
+
+Style targets for every new caption (derived from the top posts, stay inside them):
+{targets_block}
+
+Rules:
+1. Each idea must follow the topics, voice and style of the top posts above.
+2. "platform" must be one of: {platforms}.
+3. "post_type" must be one of: {post_types}.
+4. "best_time" must be exactly "{best_time}" for every idea.
+5. Do not copy any caption above word for word.
+6. Do not use misleading, sensitive or engagement-bait hashtags (for example #guaranteed or #f4f).
+7. Every caption must meet all the style targets above.
+
+Return JSON in exactly this shape, with exactly {n_ideas} items in "ideas":
+{"ideas": [{"platform": "...", "post_type": "...", "caption": "...", "best_time": "{best_time}"}]}

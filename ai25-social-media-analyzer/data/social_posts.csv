@@ -1,0 +1,151 @@
+post_id,platform,post_type,posted_at,caption,likes,comments,shares
+P001,Instagram,Carousel,2026-01-05 10:39:00,🚀 Project showcase: 6 student builds you have to see. Save the date. #CampusLife #Coding,86,6,5
+P002,Instagram,Video,2026-01-07 11:39:00,"🚀 Weekly meetup recap: 15 demos, zero slides. Save the date. #Hackathon #Python",230,10,5
+P003,Instagram,Video,2026-01-08 11:53:00,🎯 33 internship tips from members who just got offers. Bring a friend. #OpenSource #LearnToCode #CodeCraft,99,9,3
+P004,Instagram,Image,2026-01-10 12:26:00,💻 35 internship tips from members who just got offers. Who is coming with us? #CampusLife #LearnToCode #Python #OpenSource,66,7,3
+P005,X,Image,2026-01-10 19:41:00,💻 Game jam kickoff: 5 hours to build something playable. Tag your team. #LearnToCode #OpenSource #Hackathon,173,19,9
+P006,LinkedIn,Carousel,2026-01-13 11:43:00,🚀 Tech quiz night with 7 rounds and snacks. See you there. #Hackathon #Coding #OpenSource,152,8,9
+P007,X,Text,2026-01-13 12:25:00,🎯 Game jam kickoff: 16 hours to build something playable. Which one are you joining? #CodeCraft #Python,0,0,0
+P008,LinkedIn,Carousel,2026-01-13 14:52:00,🔥 Game jam kickoff: 34 hours to build something playable. See you there. #Coding #TechClub,59,6,3
+P009,LinkedIn,Text,2026-01-13 20:06:00,🎯 Alumni talk: how a senior landed a 37-round tech interview loop. Tag your team. #Hackathon #OpenSource,72,8,3
+P010,LinkedIn,Text,2026-01-17 18:12:00,✨ 8 internship tips from members who just got offers. Tag your team. #LearnToCode #Coding,65,5,2
+P011,Instagram,Video,2026-01-19 18:07:00,🚀 Project showcase: 22 student builds you have to see. Save the date. #StudentDevs,243,13,13
+P012,LinkedIn,Text,2026-01-20 09:15:00,🔥 First open-source pull request? Join our 3-person contribution sprint. Bring a friend. #CodeCraft #Hackathon,66,6,2
+P013,LinkedIn,Text,2026-01-21 15:53:00,🧠 Game jam kickoff: 7 hours to build something playable. Who is coming with us? #LearnToCode #BuildInPublic #Hackathon,113,12,8
+P014,Instagram,Image,2026-01-22 12:44:00,🔥 Our 24-hour hackathon is back with 35 team slots. What should we build next? #Hackathon #CampusLife,178,9,7
+P015,Instagram,Carousel,2026-01-22 17:08:00,🔥 Resume clinic: we reviewed 7 resumes so you do not have to guess. Tag your team.,66,5,3
+P016,X,Video,2026-01-22 19:34:00,"🙌 Weekly meetup recap: 31 demos, zero slides. What should we build next? #TechClub",99,4,5
+P017,Instagram,Video,2026-01-22 21:52:00,💻 Tech quiz night with 20 rounds and snacks. Save the date. #TechClub #StudentDevs #LearnToCode #CodeCraft,42,3,1
+P018,X,Video,2026-01-23 17:02:00,✨ Game jam kickoff: 7 hours to build something playable. Save the date.,55,3,2
+P019,Instagram,Carousel,2026-01-23 22:57:00,💻✨,49,5,2
+P020,LinkedIn,Text,2026-01-25 13:59:00,✨ Resume clinic: we reviewed 14 resumes so you do not have to guess. See you there. #CampusLife #LearnToCode #Coding #TechClub,32,3,1
+P021,Instagram,Video,2026-01-25 16:47:00,🔥 Our 24-hour hackathon is back with 31 team slots. Save the date.,86,7,4
+P022,Instagram,Video,2026-01-26 18:25:00,📣 Game jam kickoff: 27 hours to build something playable. Who is coming with us? #Hackathon #Coding #TechClub,71,4,1
+P023,Instagram,Carousel,2026-01-31 18:38:00,🔥 33 internship tips from members who just got offers. Ready to level up? #OpenSource #LearnToCode #Coding #CodeCraft,263,20,5
+P024,LinkedIn,Text,2026-02-01 11:54:00,"🎯 Hands-on Python workshop this week, 37 seats left. Who is coming with us?",47,4,0
+P025,LinkedIn,Text,2026-02-01 21:14:00,💻 Alumni talk: how a senior landed a 15-round tech interview loop. What should we build next? #Coding #CampusLife,48,2,3
+P026,LinkedIn,Carousel,2026-02-05 13:29:00,📣 Project showcase: 19 student builds you have to see. Bring a friend. #CodeCraft #Python #StudentDevs #LearnToCode,60,2,2
+P027,Instagram,Carousel,2026-02-07 22:03:00,🎯 Alumni talk: how a senior landed a 11-round tech interview loop. Save the date. #OpenSource #Coding,164,19,11
+P028,X,Video,2026-02-10 18:47:00,📣 Alumni talk: how a senior landed a 29-round tech interview loop. Tag your team. #TechClub #StudentDevs,125,13,5
+P029,LinkedIn,Image,2026-02-11 13:53:00,✨ Tech quiz night with 17 rounds and snacks. What should we build next? #OpenSource #TechClub #Python,40,2,2
+P030,Instagram,Carousel,2026-02-12 18:52:00,🙌 Project showcase: 11 student builds you have to see. Bring a friend. #Python #LearnToCode,248,18,18
+P031,Instagram,Video,2026-02-13 10:31:00,🔥 Alumni talk: how a senior landed a 9-round tech interview loop. Bring a friend. #CampusLife #LearnToCode #BuildInPublic,369,42,28
+P032,LinkedIn,Carousel,2026-02-13 14:53:00,✨ First open-source pull request? Join our 16-person contribution sprint. What should we build next? #OpenSource #Python #StudentDevs #TechClub,47,4,2
+P033,Instagram,Image,2026-02-13 18:07:00,🎯 First open-source pull request? Join our 22-person contribution sprint. Bring a friend. #Hackathon #OpenSource #CampusLife #Python,470,54,19
+P034,X,Image,2026-02-14 15:00:00,🚀 Our 24-hour hackathon is back with 31 team slots. Who is coming with us? #OpenSource #CodeCraft,70,3,2
+P035,Instagram,Carousel,2026-02-14 19:45:00,🚀 First open-source pull request? Join our 30-person contribution sprint. Which one are you joining? #Hackathon #CampusLife,507,48,28
+P036,Instagram,Image,2026-02-16 22:06:00,🧠 33 internship tips from members who just got offers. See you there. #Python #Hackathon,52,4,1
+P037,X,Video,2026-02-17 19:24:00,🧠 First open-source pull request? Join our 24-person contribution sprint. Save the date. #TechClub #LearnToCode,77,4,5
+P038,X,Video,2026-02-19 10:43:00,🚀 Resume clinic: we reviewed 16 resumes so you do not have to guess. See you there. #OpenSource #TechClub #Coding,48,4,3
+P039,Instagram,Image,2026-02-19 16:00:00,"🎯 Hands-on Python workshop this week, 16 seats left. Who is coming with us? #BuildInPublic #Hackathon #StudentDevs #CodeCraft",76,3,5
+P040,Instagram,Carousel,2026-02-20 16:17:00,🙌 Our 24-hour hackathon is back with 3 team slots. Tag your team. #CodeCraft #OpenSource,247,20,8
+P041,Instagram,Image,2026-02-21 20:48:00,✨ Project showcase: 13 student builds you have to see. Which session did you enjoy most? #BuildInPublic,0,0,0
+P042,Instagram,Image,2026-02-23 12:22:00,🔥 36 internship tips from members who just got offers. Bring a friend. #CampusLife #TechClub #OpenSource,70,5,1
+P043,Instagram,Image,2026-02-26 10:02:00,🎯 Alumni talk: how a senior landed a 11-round tech interview loop. See you there. #CodeCraft,51,2,1
+P044,LinkedIn,Carousel,2026-02-28 19:32:00,🧠 Our 24-hour hackathon is back with 40 team slots. Tag your team. #Hackathon #BuildInPublic,115,7,4
+P045,Instagram,Image,2026-02-28 21:19:00,🚀 First open-source pull request? Join our 22-person contribution sprint. Tag your team.,61,3,3
+P046,LinkedIn,Carousel,2026-03-01 18:00:00,🧠 Our 24-hour hackathon is back with 8 team slots. Link in bio. #OpenSource #Python #Coding #CodeCraft,124,12,8
+P047,LinkedIn,Carousel,2026-03-01 18:39:00,💻 Project showcase: 36 student builds you have to see. Who is coming with us?,133,11,4
+P048,X,Video,2026-03-05 11:26:00,"🧠 Hands-on Python workshop this week, 16 seats left. Save the date. #CampusLife #Hackathon",120,4,3
+P049,X,Image,2026-03-05 15:54:00,🎯 Our 24-hour hackathon is back with 7 team slots. See you there. #OpenSource #Hackathon,22,1,0
+P050,X,Video,2026-03-05 21:14:00,💻 Tech quiz night with 16 rounds and snacks. Ready to level up?,120,11,7
+P051,Instagram,Carousel,2026-03-06 13:09:00,"🎯 Weekly meetup recap: 25 demos, zero slides. What should we build next? #Hackathon",134,8,5
+P052,LinkedIn,Text,2026-03-11 10:24:00,🙌 Tech quiz night with 39 rounds and snacks. Tag your team. #CodeCraft #StudentDevs #CampusLife,43,5,0
+P053,LinkedIn,Text,2026-03-13 09:27:00,🔥 Project showcase: 10 student builds you have to see. Ready to level up? #TechClub #StudentDevs #CodeCraft,78,5,5
+P054,LinkedIn,Carousel,2026-03-16 10:02:00,🎯 Our 24-hour hackathon is back with 9 team slots. Which one are you joining? #CampusLife #TechClub #OpenSource,153,10,5
+P055,Instagram,Video,2026-03-16 17:14:00,📣 Game jam kickoff: 29 hours to build something playable. Link in bio. #BuildInPublic,116,7,5
+P056,Instagram,Carousel,2026-03-17 13:57:00,📣 Game jam kickoff: 9 hours to build something playable. Bring a friend. #Coding #TechClub #Hackathon #OpenSource,133,14,5
+P057,Instagram,Video,2026-03-21 19:30:00,🙌 First open-source pull request? Join our 16-person contribution sprint. Bring a friend.,148,12,3
+P058,LinkedIn,Text,2026-03-21 20:00:00,🙌 Our 24-hour hackathon is back with 8 team slots. What should we build next? #LearnToCode #BuildInPublic #StudentDevs,89,7,2
+P059,LinkedIn,Image,2026-03-22 20:04:00,🎯 Our 24-hour hackathon is back with 9 team slots. Ready to level up? #CampusLife,81,8,1
+P060,LinkedIn,Carousel,2026-03-23 18:23:00,🙌 16 internship tips from members who just got offers. Who is coming with us? #StudentDevs #TechClub #Hackathon,115,6,2
+P061,LinkedIn,Image,2026-03-24 14:53:00,🧠 Tech quiz night with 28 rounds and snacks. Save the date. #TechClub #CampusLife,32,3,0
+P062,LinkedIn,Carousel,2026-03-25 09:34:00,"🚀 Hands-on Python workshop this week, 7 seats left. Save the date. #LearnToCode #CodeCraft #OpenSource",147,9,4
+P063,Instagram,Video,2026-03-26 21:18:00,🧠💡,367,16,20
+P064,Instagram,Video,2026-03-26 22:48:00,🧠 First open-source pull request? Join our 21-person contribution sprint. Tag your team. #Python #Hackathon #StudentDevs,235,26,18
+P065,Instagram,Carousel,2026-03-27 16:59:00,🙌 Game jam kickoff: 12 hours to build something playable. See you there. #Python #CampusLife #TechClub #BuildInPublic,131,15,6
+P066,Instagram,Image,2026-03-27 17:03:00,"🎯 Weekly meetup recap: 3 demos, zero slides. Which session did you enjoy most? #TechClub #Hackathon",256,23,19
+P067,Instagram,Video,2026-03-28 12:59:00,"🔥 Hands-on Python workshop this week, 13 seats left. See you there. #CampusLife #CodeCraft",107,11,6
+P068,LinkedIn,Image,2026-03-28 13:47:00,🙌 Project showcase: 13 student builds you have to see. What should we build next? #CampusLife #BuildInPublic #LearnToCode #Coding,87,9,2
+P069,Instagram,Carousel,2026-03-30 12:38:00,🧠 First open-source pull request? Join our 21-person contribution sprint. See you there. #BuildInPublic #Hackathon,84,8,5
+P070,LinkedIn,Text,2026-03-30 20:29:00,"🚀 Weekly meetup recap: 27 demos, zero slides. Link in bio. #OpenSource #Hackathon #LearnToCode #StudentDevs",29,1,2
+P071,Instagram,Image,2026-04-01 18:53:00,"💻 Hands-on Python workshop this week, 10 seats left. Which session did you enjoy most?",173,13,13
+P072,Instagram,Image,2026-04-02 13:38:00,🎯 Tech quiz night with 6 rounds and snacks. Link in bio. #TechClub #OpenSource #CodeCraft #StudentDevs,75,7,2
+P073,LinkedIn,Text,2026-04-02 22:03:00,🚀 Project showcase: 22 student builds you have to see. Ready to level up? #TechClub #StudentDevs,42,1,1
+P074,X,Image,2026-04-03 17:52:00,🔥 Resume clinic: we reviewed 5 resumes so you do not have to guess. Who is coming with us? #TechClub #BuildInPublic,189,11,8
+P075,Instagram,Video,2026-04-04 19:58:00,🎯 Resume clinic: we reviewed 22 resumes so you do not have to guess. Who is coming with us?,183,10,8
+P076,X,Image,2026-04-04 21:49:00,🙌 Game jam kickoff: 31 hours to build something playable. Which session did you enjoy most? #CodeCraft #Hackathon,60,4,3
+P077,LinkedIn,Carousel,2026-04-05 16:23:00,"🔥 Hands-on Python workshop this week, 34 seats left. Who is coming with us? #CodeCraft #BuildInPublic",92,4,3
+P078,X,Text,2026-04-05 18:35:00,🙌 Alumni talk: how a senior landed a 32-round tech interview loop. Save the date. #Python #CampusLife,61,6,2
+P079,LinkedIn,Text,2026-04-06 15:27:00,💻 Our 24-hour hackathon is back with 30 team slots. Ready to level up? #OpenSource #Hackathon,20,0,1
+P080,X,Video,2026-04-06 18:11:00,💻 Project showcase: 16 student builds you have to see. Link in bio. #CampusLife #TechClub,80,4,3
+P081,Instagram,Carousel,2026-04-08 19:17:00,✨ Project showcase: 11 student builds you have to see. Link in bio. #Python,78,4,4
+P082,LinkedIn,Text,2026-04-09 16:07:00,🙌 Our 24-hour hackathon is back with 27 team slots. Who is coming with us? #OpenSource #TechClub #BuildInPublic,17,1,0
+P083,X,Image,2026-04-09 17:11:00,💻 Game jam kickoff: 22 hours to build something playable. Link in bio. #Python #TechClub,51,3,3
+P084,X,Video,2026-04-10 18:10:00,🧠 Resume clinic: we reviewed 36 resumes so you do not have to guess. See you there. #LearnToCode #Hackathon #CampusLife #StudentDevs,122,9,5
+P085,Instagram,Image,2026-04-10 22:43:00,💻 Alumni talk: how a senior landed a 10-round tech interview loop. Tag your team. #StudentDevs #Coding #CodeCraft,211,20,14
+P086,Instagram,Carousel,2026-04-11 11:13:00,💻 Tech quiz night with 25 rounds and snacks. Bring a friend. #OpenSource #LearnToCode,120,9,2
+P087,Instagram,Carousel,2026-04-15 17:08:00,"🎯 Hands-on Python workshop this week, 21 seats left. Tag your team. #CodeCraft",67,7,1
+P088,LinkedIn,Text,2026-04-15 18:09:00,"🧠 Weekly meetup recap: 6 demos, zero slides. Bring a friend.",0,0,0
+P089,X,Text,2026-04-16 12:51:00,✨ First open-source pull request? Join our 37-person contribution sprint. Which session did you enjoy most? #StudentDevs #Hackathon #CampusLife,44,2,2
+P090,LinkedIn,Image,2026-04-16 13:47:00,🔥 Project showcase: 6 student builds you have to see. Tag your team. #Hackathon,77,7,2
+P091,Instagram,Image,2026-04-16 16:07:00,🧠 Tech quiz night with 18 rounds and snacks. Save the date. #Coding #Hackathon #StudentDevs #Python,82,5,3
+P092,LinkedIn,Carousel,2026-04-17 14:19:00,"📣 Hands-on Python workshop this week, 21 seats left. Who is coming with us? #TechClub #Hackathon #StudentDevs",227,24,8
+P093,X,Image,2026-04-17 22:28:00,🔥 Our 24-hour hackathon is back with 4 team slots. Ready to level up? #OpenSource #TechClub,44,5,3
+P094,Instagram,Image,2026-04-18 13:11:00,🙌 Resume clinic: we reviewed 31 resumes so you do not have to guess. Save the date. #CampusLife #BuildInPublic,109,9,7
+P095,Instagram,Video,2026-04-20 20:30:00,🙌 Tech quiz night with 29 rounds and snacks. What should we build next? #Hackathon,124,9,3
+P096,Instagram,Carousel,2026-04-21 12:36:00,🎯 Resume clinic: we reviewed 14 resumes so you do not have to guess. Which session did you enjoy most? #BuildInPublic,172,19,6
+P097,Instagram,Image,2026-04-22 17:44:00,📣 Alumni talk: how a senior landed a 22-round tech interview loop. Save the date. #CampusLife #OpenSource,44,3,2
+P098,X,Image,2026-04-22 20:06:00,"💻 Hands-on Python workshop this week, 37 seats left. Tag your team. #Python #Hackathon",62,4,4
+P099,LinkedIn,Image,2026-04-24 21:02:00,💻 First open-source pull request? Join our 6-person contribution sprint. Save the date.,70,8,4
+P100,Instagram,Carousel,2026-05-01 14:38:00,✨ First open-source pull request? Join our 8-person contribution sprint. Bring a friend. #Coding #Python #CampusLife,257,24,5
+P101,Instagram,Image,2026-05-02 13:58:00,🎯 Alumni talk: how a senior landed a 29-round tech interview loop. Which one are you joining? #Coding #TechClub #LearnToCode,157,17,7
+P102,LinkedIn,Text,2026-05-02 17:26:00,"🎯 Hands-on Python workshop this week, 24 seats left. Save the date.",29,1,2
+P103,Instagram,Video,2026-05-03 16:31:00,🚀 Game jam kickoff: 40 hours to build something playable. Which one are you joining? #OpenSource #Hackathon #CampusLife,247,15,8
+P104,X,Video,2026-05-04 15:36:00,🔥 Project showcase: 9 student builds you have to see. Tag your team. #StudentDevs #OpenSource,14,0,1
+P105,X,Image,2026-05-07 19:49:00,"🚀 Hands-on Python workshop this week, 31 seats left. Tag your team. #TechClub #BuildInPublic",77,4,2
+P106,Instagram,Video,2026-05-07 20:29:00,"🎯 Hands-on Python workshop this week, 9 seats left. Save the date.",192,22,12
+P107,LinkedIn,Image,2026-05-08 19:08:00,"🎯 Hands-on Python workshop this week, 21 seats left. See you there. #BuildInPublic #StudentDevs #Hackathon",495,57,14
+P108,Instagram,Image,2026-05-09 09:07:00,📣 Resume clinic: we reviewed 9 resumes so you do not have to guess. Which session did you enjoy most? #LearnToCode #OpenSource #BuildInPublic,110,9,3
+P109,LinkedIn,Image,2026-05-10 09:22:00,📣 17 internship tips from members who just got offers. See you there. #Hackathon #TechClub,111,5,5
+P110,LinkedIn,Image,2026-05-11 12:59:00,✨ 7 internship tips from members who just got offers. Tag your team. #TechClub #Coding #CampusLife #LearnToCode,21,2,0
+P111,LinkedIn,Carousel,2026-05-12 11:29:00,🎯 4 internship tips from members who just got offers. Link in bio. #LearnToCode #CodeCraft #Hackathon,58,2,3
+P112,LinkedIn,Text,2026-05-12 20:25:00,✨ Alumni talk: how a senior landed a 30-round tech interview loop. Save the date.,41,3,2
+P113,Instagram,Image,2026-05-13 12:30:00,💻 32 internship tips from members who just got offers. Save the date. #Python #StudentDevs #Hackathon,37,2,2
+P114,Instagram,Video,2026-05-15 19:11:00,🧠 Resume clinic: we reviewed 3 resumes so you do not have to guess. Save the date. #CodeCraft #BuildInPublic #Python,705,39,47
+P115,LinkedIn,Text,2026-05-16 12:36:00,"📣 Hands-on Python workshop this week, 35 seats left. Bring a friend. #StudentDevs #LearnToCode",32,3,1
+P116,LinkedIn,Image,2026-05-16 16:14:00,"🙌 Hands-on Python workshop this week, 3 seats left. Save the date. #Coding #OpenSource",60,5,4
+P117,LinkedIn,Text,2026-05-20 09:13:00,"🙌 Weekly meetup recap: 29 demos, zero slides. Ready to level up? #Python #OpenSource #CampusLife",78,6,4
+P118,Instagram,Carousel,2026-05-22 17:45:00,🚀 Alumni talk: how a senior landed a 7-round tech interview loop. Tag your team. #Python #OpenSource,243,27,7
+P119,Instagram,Carousel,2026-05-22 18:47:00,🚀 First open-source pull request? Join our 15-person contribution sprint. Bring a friend. #CampusLife #TechClub,162,12,9
+P120,LinkedIn,Text,2026-05-24 15:17:00,🚀🚀🚀,35,3,1
+P121,X,Video,2026-05-24 21:32:00,"🔥 Hands-on Python workshop this week, 17 seats left. Which session did you enjoy most? #CampusLife #TechClub #CodeCraft #Coding",60,6,2
+P122,Instagram,Carousel,2026-06-02 17:01:00,📣 Game jam kickoff: 22 hours to build something playable. Bring a friend. #OpenSource #LearnToCode,93,7,3
+P123,X,Image,2026-06-03 21:17:00,"💻 Hands-on Python workshop this week, 32 seats left. Tag your team. #OpenSource #Coding #Python",40,3,1
+P124,LinkedIn,Carousel,2026-06-05 10:31:00,🎯 Tech quiz night with 21 rounds and snacks. What should we build next? #Hackathon #LearnToCode,98,11,7
+P125,Instagram,Image,2026-06-05 13:28:00,✨ Our 24-hour hackathon is back with 6 team slots. Which session did you enjoy most? #Hackathon #CampusLife #TechClub,220,19,5
+P126,Instagram,Image,2026-06-06 12:15:00,"✨ Hands-on Python workshop this week, 35 seats left. Ready to level up? #Coding",71,5,4
+P127,LinkedIn,Text,2026-06-06 20:40:00,📣 Project showcase: 17 student builds you have to see. Bring a friend. #CodeCraft #Hackathon,29,2,1
+P128,LinkedIn,Text,2026-06-07 11:51:00,🎯 Game jam kickoff: 37 hours to build something playable. Bring a friend. #CodeCraft #TechClub,55,3,2
+P129,Instagram,Carousel,2026-06-10 14:35:00,✨ Resume clinic: we reviewed 20 resumes so you do not have to guess. Bring a friend. #Coding #CampusLife #OpenSource,133,13,3
+P130,LinkedIn,Carousel,2026-06-11 17:36:00,🎯 Our 24-hour hackathon is back with 12 team slots. Link in bio. #StudentDevs #TechClub #Coding,84,7,4
+P131,LinkedIn,Image,2026-06-12 12:25:00,🔥 Project showcase: 20 student builds you have to see. Link in bio. #BuildInPublic #CampusLife #TechClub #OpenSource,65,4,3
+P132,Instagram,Image,2026-06-12 22:48:00,"🎯 Weekly meetup recap: 28 demos, zero slides. Link in bio.",99,11,2
+P133,Instagram,Carousel,2026-06-13 13:07:00,🚀 Game jam kickoff: 6 hours to build something playable. Tag your team. #Python #CodeCraft,128,9,9
+P134,X,Video,2026-06-13 14:58:00,🙌 Resume clinic: we reviewed 36 resumes so you do not have to guess. Which one are you joining? #Coding #TechClub,0,0,0
+P135,Instagram,Image,2026-06-14 09:57:00,🧠 Project showcase: 5 student builds you have to see. What should we build next? #OpenSource #Coding #Python,126,5,5
+P136,X,Text,2026-06-16 18:32:00,🎯 Tech quiz night with 29 rounds and snacks. Bring a friend. #TechClub #Python,49,3,1
+P137,LinkedIn,Carousel,2026-06-16 20:37:00,💻 Our 24-hour hackathon is back with 20 team slots. Ready to level up? #TechClub,124,7,3
+P138,LinkedIn,Image,2026-06-16 22:38:00,🔥 Alumni talk: how a senior landed a 15-round tech interview loop. See you there. #OpenSource #TechClub,61,5,4
+P139,Instagram,Image,2026-06-17 17:04:00,"🎯 Hands-on Python workshop this week, 18 seats left. Ready to level up? #BuildInPublic #LearnToCode",429,36,31
+P140,X,Text,2026-06-18 19:22:00,🚀 Resume clinic: we reviewed 36 resumes so you do not have to guess. See you there. #Coding #CampusLife,34,3,1
+P141,Instagram,Carousel,2026-06-21 16:03:00,🔥 First open-source pull request? Join our 6-person contribution sprint. Save the date. #LearnToCode #OpenSource,110,12,7
+P142,Instagram,Carousel,2026-06-22 19:16:00,🔥 First open-source pull request? Join our 6-person contribution sprint. Which session did you enjoy most? #StudentDevs #TechClub,138,14,10
+P143,LinkedIn,Image,2026-06-23 17:27:00,💻 Our 24-hour hackathon is back with 6 team slots. Who is coming with us? #BuildInPublic #Coding,74,4,4
+P144,Instagram,Video,2026-06-23 19:39:00,📣 Game jam kickoff: 38 hours to build something playable. Which one are you joining? #Hackathon #OpenSource #Coding,171,15,6
+P145,Instagram,Carousel,2026-06-26 10:49:00,📣 Game jam kickoff: 21 hours to build something playable. Who is coming with us? #CampusLife #TechClub,144,14,7
+P146,Instagram,Video,2026-06-26 20:16:00,✨ 3 internship tips from members who just got offers. See you there.,600,24,39
+P147,Instagram,Image,2026-06-27 12:11:00,🧠 Project showcase: 33 student builds you have to see. Which one are you joining?,70,8,4
+P148,Instagram,Image,2026-06-27 12:38:00,📣 Alumni talk: how a senior landed a 6-round tech interview loop. Who is coming with us? #OpenSource #LearnToCode #TechClub,171,7,4
+P149,X,Video,2026-06-27 18:42:00,🙌 Alumni talk: how a senior landed a 6-round tech interview loop. Save the date. #LearnToCode #BuildInPublic #TechClub,34,3,2
+P150,Instagram,Video,2026-06-28 15:24:00,🧠 First open-source pull request? Join our 23-person contribution sprint. Which one are you joining?,239,21,8
